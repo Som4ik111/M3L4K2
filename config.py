@@ -1,0 +1,2 @@
+TOKEN = '7808813003:AAHwxaDYLW4NFEwu9tMo3o5TG8mgplO6gOY'
+DATABASE = 'projects.db'
